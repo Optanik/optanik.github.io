@@ -1,0 +1,15 @@
+title: Optanik developer docs
+description: Optanik MCP server, REST API, free IT admin scripts and installs for Windows, Mac and Linux.
+url: https://optanik.github.io
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+logo: https://optanik.com/static/images/favicon.png
+social:
+  name: Optanik
+  links:
+    - https://optanik.com
+    - https://github.com/Optanik
+    - https://www.linkedin.com/company/optanik
+    - https://x.com/optanik
